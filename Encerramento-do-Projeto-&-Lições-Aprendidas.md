@@ -25,9 +25,11 @@ O relatório busca atingir diversos objetivos fundamentais para a conclusão org
 ## Métricas do projeto
 Este software foi projetado para entregar uma solução de delivery personalizada, buscando não depender de marketplaces externos e permitindo ao restaurante gerenciar seus próprios dados de clientes e pedidos. Abaixo, listamos as metas principais e seu cumprimento:
 
-### Prazo e Orçamento: O projeto foi concluído dentro do prazo e orçamento estimados, sem grandes desvios.
+### Prazo e Orçamento: 
+O projeto foi concluído dentro do prazo e orçamento estimados, sem grandes desvios.
 
-### Funcionalidades: Todas as funcionalidades principais, descritas no escopo inicial, foram entregues e estão operacionais:
+### Funcionalidades: 
+Todas as funcionalidades principais, descritas no escopo inicial, foram entregues e estão operacionais:
 
 * Cadastro de cliente
 * Visualização e atualização de perfil de cliente
@@ -40,7 +42,8 @@ Este software foi projetado para entregar uma solução de delivery personalizad
 * Visualização do histórico de pedidos
 * Gerenciamento de entregas e atualizações de status em tempo real
 
-### Melhoria na experiência do cliente: O sistema oferece uma experiência aprimorada, permitindo que o cliente visualize o cardápio, faça pedidos e acompanhe o status da entrega em tempo real, resultando em maior transparência e satisfação durante todo o processo de compra e entrega.
+### Melhoria na experiência do cliente: 
+O sistema oferece uma experiência aprimorada, permitindo que o cliente visualize o cardápio, faça pedidos e acompanhe o status da entrega em tempo real, resultando em maior transparência e satisfação durante todo o processo de compra e entrega.
 
 O software é capaz de realizar todas as funcionalidades previstas no planejamento inicial:
 
