@@ -1,3 +1,6 @@
+
+![ospf](https://github.com/user-attachments/assets/f95628f4-5e86-4c3e-bc5d-c5e7cb9ea2c9)
+
 # 1.Relatório de encerramento do Projeto
 ## Informações do Projeto
 Nome do Projeto: Luigi's Pizzeria 
@@ -68,3 +71,5 @@ A comunicação entre os membros da equipe foi um ponto forte do projeto. A plat
 ![image](https://github.com/user-attachments/assets/5b12a8bf-d5ae-4b26-89e7-dc3e8b52d791)
 
 # 2.Lições Aprendidas
+![licaof1](https://github.com/user-attachments/assets/bf73ae11-0494-4567-8151-5dc281b3e951)
+![licaof2](https://github.com/user-attachments/assets/95274693-481e-45c1-8236-34df00468980)
