@@ -57,20 +57,7 @@ O software é capaz de realizar todas as funcionalidades previstas no planejamen
 ![vaf2](https://github.com/user-attachments/assets/7cfce986-4358-451c-a6b5-d8c516d58b8a)
 
 ## Satisfação do Cliente
-<html>
-<body>
-<!--StartFragment-->
-Budget | ​☐​ On Budget       ​☐​ Over Budget     ​☒​Under Budget
--- | --
-Schedule | ​☒​ On Schedule   ​☐​ Behind Schedule    ​☐​ Ahead of Schedule
-Scope | ​​☐​  The scope met my needs   ​​☐​ The scope did not meet my needs
-Quality | ​​☐​  Exceed Expectations   ​☐​  Meets Expectations  ​​☐​  Does not meet expectations
-Communication | ​​☐​  Frequency was good   ​☐​  Type of communication good  ​​☐​  Content was useful
-Overall | ​​☐​  Exceed Expectations   ​☐​  Meets Expectations  ​​☐​  Does not meet expectations
-
-<!--EndFragment-->
-</body>
-</html>
+![clienteger](https://github.com/user-attachments/assets/5cda4888-d861-408a-baed-c3d364d74938)
 
 ## Gestão de comunicação
 A comunicação entre os membros da equipe foi um ponto forte do projeto. A plataforma Microsoft Teams foi utilizada de forma consistente para reuniões e notificações de atualização de projetos. Houve reuniões periódicas para discutir o andamento das tarefas e atualizações menores eram notificadas rapidamente pela plataforma. Esse fluxo de comunicação constante e eficaz contribuiu para o alinhamento das equipes em todas as fases, assegurando que todos estivessem cientes dos marcos, entregáveis e mudanças ao longo do processo.
@@ -78,7 +65,4 @@ A comunicação entre os membros da equipe foi um ponto forte do projeto. A plat
 ## Gestão dos riscos
 
 
-# Lições Aprendidas
-![licao1](https://github.com/user-attachments/assets/dd109fdb-aafb-4b1a-8198-f4e2cae74f3d)
-![licao2](https://github.com/user-attachments/assets/dc72561a-4aa1-4975-abf9-b3cc1572abd1)
-
+# 2.Lições Aprendidas
