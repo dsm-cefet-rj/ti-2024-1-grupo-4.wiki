@@ -52,6 +52,26 @@ O software é capaz de realizar todas as funcionalidades previstas no planejamen
 * Fazer, cancelar e atualizar pedidos
 * Acompanhar o status de entrega
 
+## Valor Agregado e Índices
+![vaf1](https://github.com/user-attachments/assets/15f34179-a1c4-41bd-bac9-a450d7458bb0)
+![vaf2](https://github.com/user-attachments/assets/7cfce986-4358-451c-a6b5-d8c516d58b8a)
+
+## Satisfação do Cliente
+<html>
+<body>
+<!--StartFragment-->
+Categoria | Avaliação
+-- | --
+Orçamento | [ ] No orçamento [ ] Acima do orçamento [ x ] Abaixo do orçamento
+Cronograma | [ x ] No prazo [ ] Atrasado [ ] Adiantado
+Escopo | [ x ] O escopo atendeu às necessidades [ ] O escopo não atendeu às necessidades
+Qualidade | [ ] Excedeu às expectativas [ x ] Atendeu às expectativas [ ] Não atendeu às expectativas
+Comunicação | [ x ] Frequência foi boa [ x ] Tipo de comunicação foi bom [ x ] O conteúdo foi útil
+Geral | [ ] Excedeu às expectativas [ x ] Atendeu às expectativas [ ] Não atendeu às expectativas
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 # Lições Aprendidas
