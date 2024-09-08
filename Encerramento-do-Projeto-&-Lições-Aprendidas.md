@@ -1,10 +1,14 @@
 # 1.Relatório de encerramento do Projeto
 ## Informações do Projeto
-Nome do Projeto: | Luigi's Pizzeria 
-Tamanho do Projeto: | 146 dias ( Inicio: 27/02/2024 ; Fim: 02/09/2024 )
-Equipe Gerencia: | Jennifer / Juliana / Ryan
-Equipe Psw: | Emanuelle / Hernani / Jean / Vitor
-Data da submissão: | 09/09/2024
+Nome do Projeto: Luigi's Pizzeria 
+
+Tamanho do Projeto: 146 dias ( Inicio: 27/02/2024 ; Fim: 09/09/2024 )
+
+Equipe Gerencia: Jennifer, Juliana e Ryan
+
+Equipe Psw: Emanuelle, Hernani, Jean e Vitor
+
+Data da submissão:  09/09/2024
 
 
 
