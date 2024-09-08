@@ -60,18 +60,22 @@ O software é capaz de realizar todas as funcionalidades previstas no planejamen
 <html>
 <body>
 <!--StartFragment-->
-Categoria | Avaliação
+Budget | ​☐​ On Budget       ​☐​ Over Budget     ​☒​Under Budget
 -- | --
-Orçamento | [ ] No orçamento [ ] Acima do orçamento [ x ] Abaixo do orçamento
-Cronograma | [ x ] No prazo [ ] Atrasado [ ] Adiantado
-Escopo | [ x ] O escopo atendeu às necessidades [ ] O escopo não atendeu às necessidades
-Qualidade | [ ] Excedeu às expectativas [ x ] Atendeu às expectativas [ ] Não atendeu às expectativas
-Comunicação | [ x ] Frequência foi boa [ x ] Tipo de comunicação foi bom [ x ] O conteúdo foi útil
-Geral | [ ] Excedeu às expectativas [ x ] Atendeu às expectativas [ ] Não atendeu às expectativas
+Schedule | ​☒​ On Schedule   ​☐​ Behind Schedule    ​☐​ Ahead of Schedule
+Scope | ​​☐​  The scope met my needs   ​​☐​ The scope did not meet my needs
+Quality | ​​☐​  Exceed Expectations   ​☐​  Meets Expectations  ​​☐​  Does not meet expectations
+Communication | ​​☐​  Frequency was good   ​☐​  Type of communication good  ​​☐​  Content was useful
+Overall | ​​☐​  Exceed Expectations   ​☐​  Meets Expectations  ​​☐​  Does not meet expectations
 
 <!--EndFragment-->
 </body>
 </html>
+
+## Gestão de comunicação
+A comunicação entre os membros da equipe foi um ponto forte do projeto. A plataforma Microsoft Teams foi utilizada de forma consistente para reuniões e notificações de atualização de projetos. Houve reuniões periódicas para discutir o andamento das tarefas e atualizações menores eram notificadas rapidamente pela plataforma. Esse fluxo de comunicação constante e eficaz contribuiu para o alinhamento das equipes em todas as fases, assegurando que todos estivessem cientes dos marcos, entregáveis e mudanças ao longo do processo.
+
+## Gestão dos riscos
 
 
 # Lições Aprendidas
