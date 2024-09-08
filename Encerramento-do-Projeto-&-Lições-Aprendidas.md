@@ -63,6 +63,8 @@ O software é capaz de realizar todas as funcionalidades previstas no planejamen
 A comunicação entre os membros da equipe foi um ponto forte do projeto. A plataforma Microsoft Teams foi utilizada de forma consistente para reuniões e notificações de atualização de projetos. Houve reuniões periódicas para discutir o andamento das tarefas e atualizações menores eram notificadas rapidamente pela plataforma. Esse fluxo de comunicação constante e eficaz contribuiu para o alinhamento das equipes em todas as fases, assegurando que todos estivessem cientes dos marcos, entregáveis e mudanças ao longo do processo.
 
 ## Gestão dos riscos
-
+![image](https://github.com/user-attachments/assets/00c27516-633e-4ddb-bf57-d17b4b63a9fc)
+![image](https://github.com/user-attachments/assets/f5f27dee-3e4f-4570-9998-88e58e360230) 
+![image](https://github.com/user-attachments/assets/5b12a8bf-d5ae-4b26-89e7-dc3e8b52d791)
 
 # 2.Lições Aprendidas
