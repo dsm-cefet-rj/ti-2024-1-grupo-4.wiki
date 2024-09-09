@@ -58,6 +58,8 @@ O software é capaz de realizar todas as funcionalidades previstas no planejamen
 ## Valor Agregado e Índices
 ![vaf1](https://github.com/user-attachments/assets/15f34179-a1c4-41bd-bac9-a450d7458bb0)
 ![vaf2](https://github.com/user-attachments/assets/7cfce986-4358-451c-a6b5-d8c516d58b8a)
+https://cefetrjbr-my.sharepoint.com/:x:/g/personal/17404104750_cefet-rj_br/EVjGAJnGEPtHuCvai4BPdloBq4gpMyXWnj5ZM0bu2QYBGw?e=0MYXk9
+
 
 ## Satisfação do Cliente
 ![clienteger](https://github.com/user-attachments/assets/5cda4888-d861-408a-baed-c3d364d74938)
